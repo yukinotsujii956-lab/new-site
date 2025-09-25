@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mono Studio | シンプルで美しいランディング</title>
+  <meta name="description" content="Apple風のミニマルデザインで、サービスや作品を美しく紹介する1ページサイト。">
+  <link rel="stylesheet" href="assets/css/style.css?v=1">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Mono<span>Studio</span></a>
+
+      <nav class="site-nav" id="nav">
+        <a href="#about">概要</a>
+        <a href="#features">特徴</a>
+        <a href="#work">作例</a>
+        <a href="#contact" class="btn sm">お問い合わせ</a>
+      </nav>
+
+      <button class="nav-toggle" aria-label="メニュー" aria-controls="nav" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1 class="hero-title">伝わるデザインを、<br class="sp">シンプルに。</h1>
+      <p class="hero-lead">余白・タイポ・カラーを最小限に。視線誘導と読みやすさに徹したランディング。</p>
+      <div class="hero-cta">
+        <a class="btn" href="#contact">無料相談</a>
+        <a class="btn outline" href="#work">作例を見る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container narrow">
+      <h2>Mono Studio について</h2>
+      <p class="lead">
+        1ページで要点を伝える、軽量で高速なウェブ。写真やコピーを差し替えるだけで、業種問わずそのまま使えます。
+      </p>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section alt">
+    <div class="container">
+      <h2>特徴</h2>
+      <div class="grid cards-3">
+        <div class="card">
+          <h3>ミニマル</h3>
+          <p>余白とタイポグラフィ中心。装飾を抑え、内容を引き立てます。</p>
+        </div>
+        <div class="card">
+          <h3>高速&軽量</h3>
+          <p>プレーンHTML/CSSで爆速表示。検索や広告LPにも◎。</p>
+        </div>
+        <div class="card">
+          <h3>汎用設計</h3>
+          <p>テキストと画像を入れ替えるだけ。どの業種にも適用可。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section id="work" class="section">
+    <div class="container">
+      <h2>作例</h2>
+      <div class="grid gallery">
+        <figure class="glow"><img src="assets/images/hero.jpg" alt=""><figcaption>Hero イメージ</figcaption></figure>
+        <figure class="glow"><img src="assets/images/hero.jpg" alt=""><figcaption>カードセクション</figcaption></figure>
+        <figure class="glow"><img src="assets/images/hero.jpg" alt=""><figcaption>CTA 帯</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container cta-inner">
+      <h2>今すぐ、伝わる1ページを。</h2>
+      <p>コピーと写真を送ってくれれば、そのまま公開できます。</p>
+      <a class="btn solid" href="#contact">相談してみる</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section alt">
+    <div class="container narrow">
+      <h2>お問い合わせ</h2>
+      <form action="https://formspree.io/f/xxxxxxxx" method="POST" class="form">
+        <label>お名前<input type="text" name="name" required></label>
+        <label>メール<input type="email" name="email" required></label>
+        <label>内容<textarea name="message" rows="4" required></textarea></label>
+        <button type="submit" class="btn">送信</button>
+      </form>
+      <p class="note">※ Formspree のフォームID（/f/xxxx）に差し替えてください。</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© Mono Studio</small>
+    </div>
+  </footer>
+
+  <script>
+    // モバイルナビ
+    const btn = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('nav');
+    btn.addEventListener('click', ()=>{
+      nav.classList.toggle('open');
+      btn.classList.toggle('open');
+      const opened = btn.classList.contains('open');
+      btn.setAttribute('aria-expanded', opened);
+      document.documentElement.classList.toggle('no-scroll', opened);
+    });
+  </script>
+</body>
+</html>
